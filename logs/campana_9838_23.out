@@ -1,0 +1,3 @@
+Campaña: exp_A_1  Caso: case_0023  Nodo: cpu01.c3.uniovi.es  Inicio: Tue Dec  8 08:15:11 PM CET 2026
+ID=case_0023 STATUS=INVALID THREADS=1 TOTAL_TIME_S=33.872323 COMPUTE_TIME_S=33.757742 IO_TIME_S=0.114576 MAXRSS_KB=392948
+Código de salida: 0  Fin: Tue Dec  8 08:15:45 PM CET 2026

@@ -1,0 +1,3 @@
+Campaña: final  Caso: case_0006  Nodo: cpu01.c3.uniovi.es  Inicio: Fri Dec 11 08:06:39 PM CET 2026
+ID=case_0006 STATUS=OK THREADS=2 TOTAL_TIME_S=11.737362 COMPUTE_TIME_S=11.737358 IO_TIME_S=0.000000 MAXRSS_KB=327052
+Código de salida: 0  Fin: Fri Dec 11 08:06:51 PM CET 2026

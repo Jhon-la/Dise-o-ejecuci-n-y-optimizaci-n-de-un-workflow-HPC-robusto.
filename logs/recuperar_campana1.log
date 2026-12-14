@@ -1,0 +1,29 @@
+Resumen de campana1:
+      7 FALLIDO
+      3 INVALIDO
+     20 VALIDO
+Detalle en results/campana1/validacion.csv
+--- Ronda de reintento 1: tareas 7,11,14,18,23,25,27,28,29,30
+Submitted batch job 9743
+Resumen de campana1:
+      3 FALLIDO
+      3 INVALIDO
+     24 VALIDO
+Detalle en results/campana1/validacion.csv
+--- Ronda de reintento 2: tareas 14,25,28
+Submitted batch job 9753
+Resumen de campana1:
+      3 FALLIDO
+      3 INVALIDO
+     24 VALIDO
+Detalle en results/campana1/validacion.csv
+=== Decisión final de campana1
+     24 COMPLETADO
+      6 REVISAR
+11,case_0011,INVALIDO,STATUS=INVALID,2,REVISAR
+14,case_0014,FALLIDO,codigo 75,3,REVISAR
+23,case_0023,INVALIDO,STATUS=INVALID,2,REVISAR
+25,case_0025,FALLIDO,codigo 75,3,REVISAR
+28,case_0028,FALLIDO,codigo 75,3,REVISAR
+30,case_0030,INVALIDO,STATUS=INVALID,2,REVISAR
+Detalle en results/campana1/estado_final.csv

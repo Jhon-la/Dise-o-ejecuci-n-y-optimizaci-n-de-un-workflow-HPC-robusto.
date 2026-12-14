@@ -1,0 +1,3 @@
+Campaña: exp_B_1  Caso: case_0022  Nodo: cpu01.c3.uniovi.es  Inicio: Tue Dec  8 08:17:44 PM CET 2026
+ID=case_0022 STATUS=OK THREADS=1 TOTAL_TIME_S=15.123842 COMPUTE_TIME_S=14.096879 IO_TIME_S=0.026890 MAXRSS_KB=326924
+Código de salida: 0  Fin: Tue Dec  8 08:17:59 PM CET 2026

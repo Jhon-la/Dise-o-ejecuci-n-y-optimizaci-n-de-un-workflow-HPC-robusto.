@@ -1,0 +1,34 @@
+nohup: ignoring input
+=== Workflow final: inicio Fri Dec 11 08:06:06 PM CET 2026
+--- Primera pasada: 30 casos, 5 a la vez con 2 CPU cada uno
+Submitted batch job 10391
+Resumen de final:
+      7 FALLIDO
+      3 INVALIDO
+     20 VALIDO
+Detalle en results/final/validacion.csv
+--- Ronda de reintento 1: tareas 2,3,5,7,11,13,26,27,28,29
+Submitted batch job 10421
+Resumen de final:
+      3 FALLIDO
+      3 INVALIDO
+     24 VALIDO
+Detalle en results/final/validacion.csv
+--- Ronda de reintento 2: tareas 2,26,29
+Submitted batch job 10431
+Resumen de final:
+      3 FALLIDO
+      3 INVALIDO
+     24 VALIDO
+Detalle en results/final/validacion.csv
+=== Decisión final de final
+     24 COMPLETADO
+      6 REVISAR
+2,case_0014,FALLIDO,codigo 75,3,REVISAR
+5,case_0030,INVALIDO,STATUS=INVALID,2,REVISAR
+7,case_0023,INVALIDO,STATUS=INVALID,2,REVISAR
+26,case_0028,FALLIDO,codigo 75,3,REVISAR
+28,case_0011,INVALIDO,STATUS=INVALID,2,REVISAR
+29,case_0025,FALLIDO,codigo 75,3,REVISAR
+Detalle en results/final/estado_final.csv
+=== Workflow final: fin Fri Dec 11 08:09:00 PM CET 2026  Duración: 174 s

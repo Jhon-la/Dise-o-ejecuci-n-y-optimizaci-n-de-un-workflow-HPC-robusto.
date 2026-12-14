@@ -1,0 +1,3 @@
+Campaña: final  Caso: case_0011  Nodo: cpu01.c3.uniovi.es  Inicio: Fri Dec 11 08:07:11 PM CET 2026
+ID=case_0011 STATUS=INVALID THREADS=2 TOTAL_TIME_S=0.947710 COMPUTE_TIME_S=0.947707 IO_TIME_S=0.000000 MAXRSS_KB=130820
+Código de salida: 0  Fin: Fri Dec 11 08:07:12 PM CET 2026

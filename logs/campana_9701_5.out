@@ -1,0 +1,3 @@
+Campaña: piloto  Caso: case_0005  Nodo: cpu01.c3.uniovi.es  Inicio: Tue Dec  8 06:20:10 PM CET 2026
+ID=case_0005 STATUS=OK THREADS=1 TOTAL_TIME_S=7.600717 COMPUTE_TIME_S=7.536911 IO_TIME_S=0.063801 MAXRSS_KB=261692
+Código de salida: 0  Fin: Tue Dec  8 06:20:17 PM CET 2026

@@ -1,0 +1,3 @@
+Campaña: campana1  Caso: case_0018  Nodo: cpu01.c3.uniovi.es  Inicio: Tue Dec  8 07:23:27 PM CET 2026
+ID=case_0018 STATUS=OK THREADS=1 TOTAL_TIME_S=2.245136 COMPUTE_TIME_S=2.131082 IO_TIME_S=0.114050 MAXRSS_KB=98364
+Código de salida: 0  Fin: Tue Dec  8 07:23:29 PM CET 2026

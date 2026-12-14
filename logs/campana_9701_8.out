@@ -1,0 +1,3 @@
+Campaña: piloto  Caso: case_0008  Nodo: cpu01.c3.uniovi.es  Inicio: Tue Dec  8 06:20:17 PM CET 2026
+ID=case_0008 STATUS=OK THREADS=1 TOTAL_TIME_S=14.424824 COMPUTE_TIME_S=11.309193 IO_TIME_S=0.115545 MAXRSS_KB=523372
+Código de salida: 0  Fin: Tue Dec  8 06:20:32 PM CET 2026

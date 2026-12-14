@@ -1,0 +1,3 @@
+Campaña: final  Caso: case_0018  Nodo: cpu01.c3.uniovi.es  Inicio: Fri Dec 11 08:07:47 PM CET 2026
+ID=case_0018 STATUS=OK THREADS=2 TOTAL_TIME_S=1.183316 COMPUTE_TIME_S=1.063748 IO_TIME_S=0.119564 MAXRSS_KB=97184
+Código de salida: 0  Fin: Fri Dec 11 08:07:48 PM CET 2026

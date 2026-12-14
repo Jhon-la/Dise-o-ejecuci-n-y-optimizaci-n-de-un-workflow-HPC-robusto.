@@ -1,0 +1,3 @@
+Campaña: exp_B_2  Caso: case_0030  Nodo: cpu01.c3.uniovi.es  Inicio: Tue Dec  8 08:23:21 PM CET 2026
+ID=case_0030 STATUS=INVALID THREADS=1 TOTAL_TIME_S=37.650056 COMPUTE_TIME_S=37.587977 IO_TIME_S=0.062071 MAXRSS_KB=327052
+Código de salida: 0  Fin: Tue Dec  8 08:23:58 PM CET 2026

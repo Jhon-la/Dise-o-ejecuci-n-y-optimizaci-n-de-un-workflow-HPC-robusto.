@@ -1,0 +1,66 @@
+nohup: ignoring input
+--- exp_A_1: Tue Dec  8 08:14:49 PM CET 2026
+Resumen de exp_A_1:
+      7 FALLIDO
+      3 INVALIDO
+     20 VALIDO
+Detalle en results/exp_A_1/validacion.csv
+--- exp_B_1: Tue Dec  8 08:17:20 PM CET 2026
+Resumen de exp_B_1:
+      7 FALLIDO
+      3 INVALIDO
+     20 VALIDO
+Detalle en results/exp_B_1/validacion.csv
+--- exp_C_1: Tue Dec  8 08:19:20 PM CET 2026
+Resumen de exp_C_1:
+      7 FALLIDO
+      3 INVALIDO
+     20 VALIDO
+Detalle en results/exp_C_1/validacion.csv
+--- exp_A_2: Tue Dec  8 08:20:48 PM CET 2026
+Resumen de exp_A_2:
+      7 FALLIDO
+      3 INVALIDO
+     20 VALIDO
+Detalle en results/exp_A_2/validacion.csv
+--- exp_B_2: Tue Dec  8 08:23:20 PM CET 2026
+Resumen de exp_B_2:
+      7 FALLIDO
+      3 INVALIDO
+     20 VALIDO
+Detalle en results/exp_B_2/validacion.csv
+--- exp_C_2: Tue Dec  8 08:25:20 PM CET 2026
+Resumen de exp_C_2:
+      7 FALLIDO
+      3 INVALIDO
+     20 VALIDO
+Detalle en results/exp_C_2/validacion.csv
+--- exp_A_3: Tue Dec  8 08:26:47 PM CET 2026
+Resumen de exp_A_3:
+      7 FALLIDO
+      3 INVALIDO
+     20 VALIDO
+Detalle en results/exp_A_3/validacion.csv
+--- exp_B_3: Tue Dec  8 08:29:19 PM CET 2026
+Resumen de exp_B_3:
+      7 FALLIDO
+      3 INVALIDO
+     20 VALIDO
+Detalle en results/exp_B_3/validacion.csv
+--- exp_C_3: Tue Dec  8 08:31:19 PM CET 2026
+Resumen de exp_C_3:
+      7 FALLIDO
+      3 INVALIDO
+     20 VALIDO
+Detalle en results/exp_C_3/validacion.csv
+=== Experimentos terminados
+estrategia,repeticion,trabajo,tiempo_s,cpu_reservada_s,validos
+A,1,9838,114,606,20
+B,1,9868,91,600,20
+C,1,9898,65,636,20
+A,2,9928,114,599,20
+B,2,9958,91,599,20
+C,2,9988,65,638,20
+A,3,10018,114,598,20
+B,3,10086,91,602,20
+C,3,10119,65,640,20
